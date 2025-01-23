@@ -7,7 +7,6 @@ Android OS may decide to kill your app to make space for other active apps, the 
 To protect your data, you create a separate layer to deal with all data retrieval and changes.
 This means, each app will have at least two layers
 
-<img src="images/SimpleAppLayers.png" alt="Simple App Diagram" width="300"/>
 
 
 ## Dependency injection best practices
