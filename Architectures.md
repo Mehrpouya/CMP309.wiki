@@ -13,7 +13,7 @@ Sure, ok, so think about it this way. Different cultures have specific words tha
 **Can you give me some examples?**
 Not yet!
 **I asked Gemini to describe it using a dialogue approach. this is what they said**
-![/images/GeminiExDSL.png](Gemini explains DSL)
+[[/images/GeminiExDSL.png|Gemini explains DSL]]
 
 
 **Can you give me some examples of layers?**
