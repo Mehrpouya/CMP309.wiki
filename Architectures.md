@@ -1,7 +1,7 @@
 # Intro
 Android apps are made of layers. layers are a way to break down different parts of an app to independent and more focused chunks or parts, bit like classes.
 ** Why like classes? **
-Because they're not the same, but their concepts somehow relates. What you need to remember is that Android official language Kotlin is a [#DBL](domain based language).
+Because they're not the same, but their concepts somehow relates. What you need to remember is that Android official language Kotlin is a [domain based language](#DBL).
 ## <a name="DBL"></a> Domain Based Language
 **What does that suppose to mean?**
 This means, you can have 3 or 5 different words that they all mean "class" but each slightly different to each other.
