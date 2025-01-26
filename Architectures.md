@@ -15,16 +15,24 @@ Not yet!
 **I asked Gemini to describe it using a dialogue approach. this is what they said**
 [[/images/GeminiExDSL.png|Gemini explains DSL]]
 
-
-**Can you give me some examples of layers?**
-## UI layer
-Think of them as images, they are dead. They are in a way static until an event happens. A touch, Scroll, changes to the background data of UIs.
-Some people call it presentation layer, which sounds better somehow.
 # Reactive architecture
 
-# Unidirectional Data Flow
+## Single Source of Truth (SSOT)
+To protect your data, you create a separate layer to deal with all data retrieval and changes.
+This means, each app will have at least two layers. Single Source of Truth is a bit like Singleton design pattern, it means anytime you create a new datatype in your app, you also create a SSOT who will be the sole owner of that data and in chanrge of  access to it and making changes.
+
+ To achieve this, the SSOT exposes the data using an immutable type, SSOT exposes functions or receive events that other types can call.
+
+## Unidirectional Data Flow (UDF)
+This is about how data flows from its sources to UI and back. This is a bit like Gradle, it is about working out the bestr route for data retrieval and changes. state or data usually flow from the higher-scoped types of the hierarchy to the lower-scoped ones. Events are usually triggered from the lower-scoped types until they reach the SSOT for the corresponding data type.
+
 
 # UI State management
 Here you need to develop your UI layer with an approach that your application and UI can deal with different mobile states.
 
 # Coroutines and flows
+
+**Can you give me some examples of layers?**
+## UI layer
+Think of them as images, they are dead. They are in a way static until an event happens. A touch, Scroll, changes to the background data of UIs.
+Some people call it presentation layer, which sounds better somehow.
