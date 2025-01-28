@@ -24,6 +24,9 @@ This means, each app will have at least two layers. Single Source of Truth is a 
  To achieve this, the SSOT exposes the data using an immutable type, SSOT exposes functions or receive events that other types can call.
 
 ## Unidirectional Data Flow (UDF)
+Rmember this:
+> Events go in, states comes out.
+
 This is about how data flows from its sources to UI and back. This is a bit like Gradle, it is about working out the bestr route for data retrieval and changes. state or data usually flow from the higher-scoped types of the hierarchy to the lower-scoped ones. Events are usually triggered from the lower-scoped types until they reach the SSOT for the corresponding data type.
 
 
